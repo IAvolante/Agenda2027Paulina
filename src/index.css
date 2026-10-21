@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-canvas: #F9F6F1;
+    --bg-surface: #FFFDFB;
+    --bg-oat: #F2ECE1;
+    --rose-dusty: #C97A73;
+    --rose-soft: #F5E4E2;
+    --rose-deep: #A95B54;
+    --espresso: #3D2B24;
+    --cocoa: #6B5146;
+    --taupe: #947B70;
+    --border-warm: #E5DCD0;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--espresso);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-serif-editorial {
+    font-family: 'Fraunces', Georgia, serif;
+  }
+
+  .font-mono-time {
+    font-family: 'JetBrains Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F4EFE7;
+}
+::-webkit-scrollbar-thumb {
+  background: #D6C7B7;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #BFA895;
+}
+
+/* Print / PDF Styles for Paulina's Agenda Export */
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #221814 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-card {
+    box-shadow: none !important;
+    border: 1px solid #D5C8B8 !important;
+    break-inside: avoid;
+  }
+}
